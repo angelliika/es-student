@@ -1,4 +1,5 @@
 name: 1.3.2 Скрипт проверки на устройстве
+
 on:
   push:
   workflow_dispatch:
