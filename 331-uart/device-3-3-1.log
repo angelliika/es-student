@@ -1,0 +1,60 @@
+задание: 3.3.1
+проект: 331-uart
+конденсатор, мкФ: 4.7
+устройство: 2e8a:000a
+серийный номер: 5303284718A63B9C
+порт: /dev/ttyACM0
+начало: 2026-12-02T23:32:21
+   0.000 --> 
+   0.503 --> help
+   0.504 <-- help
+   0.505 <-- help             list of commands
+   0.505 <-- scope            UART0 line on ADC: scope <baud> <text>
+   0.505 <-- block            64 bytes from UART1 to UART0: block irq|poll
+   0.505 <-- link             text from UART0 to UART1 and back: link <text>
+   0.505 <-- baud_shift       shift UART1 baud rate: baud_shift <percent>
+   0.505 <-- text             32 characters from UART1 to UART0
+   0.505 <-- parity           parity of UART0 and UART1: parity <rx> <tx>
+   0.505 <-- loop             UART0 loopback: loop internal|pins
+   0.505 <-- echo             text through UART0 and back: echo <text>
+   0.505 <-- edge             rise and fall of the RC line: edge pp|od
+   0.505 <-- button           button state and press count
+   0.505 <-- led_enable       turn led on
+   0.505 <-- led_disable      turn led off
+   0.505 <-- led_blink        blink led
+   0.505 <-- led_period       set blink period: led_period <period_ms>
+   0.506 <-- info             device passport
+   0.506 <-- uptime           time since reset
+   0.506 <-- pi_start         start pi calculation: pi_start [<terms>]
+   0.506 <-- pi               pi result or calculation state
+   0.506 <-- profiling        stopwatch counts, means and maxima
+   0.556 <-- profiling_reset  reset all stopwatch results
+   1.511 --> info
+   1.561 <-- info
+   1.561 <-- name: es-uart
+   1.561 <-- version: 1.0.0
+   1.561 <-- project: 331-uart
+   1.561 <-- repo: https://github.com/L3V666/es-student
+   1.561 <-- board: pico
+   1.561 <-- serial: 5303284718A63B9C
+   1.561 <-- chip: manufacturer 0x927, part 0x0002, revision 2
+   1.561 <-- pico-sdk: 2.3.0
+   2.515 --> edge pp
+   2.566 <-- edge pp
+   2.566 <-- edge pp: rise 4.3 ms, fall 4.2 ms
+   5.525 --> edge od
+   5.575 <-- edge od
+   6.028 <-- edge od: rise 166.8 ms, fall 4.2 ms
+  10.550 --> edge pp
+  10.600 <-- edge pp
+  10.600 <-- edge pp: rise 4.3 ms, fall 4.2 ms
+  13.565 --> edge od
+  13.615 <-- edge od
+  14.068 <-- edge od: rise 166.9 ms, fall 4.2 ms
+  18.590 --> edge xx
+  18.640 <-- edge xx
+  18.640 <-- error: usage edge pp|od
+  19.093 --> edge
+  19.143 <-- edge
+  19.143 <-- error: usage edge pp|od
+итог: отправлено кадров 9, принято строк 43
